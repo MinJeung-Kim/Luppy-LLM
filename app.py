@@ -4,9 +4,18 @@ from langchain_community.chat_models import ChatOllama
 from langchain_core.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 import json
+from fastapi.middleware.cors import CORSMiddleware
+
 
 app = FastAPI(title="Ollama LLM Image Suggest", version="1.0")
 
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 # Ollama 기반 LLM 설정
 # (기본 포트 11434로 ollama serve가 실행 중이어야 함)
 llm = ChatOllama(model="llama3.1", temperature=0.7)
