@@ -1,0 +1,28 @@
+{
+    "cSpell.words": [
+        "ndarray",
+        "numpy",
+        "opencv",
+        "fastapi",
+        "pydantic",
+        "ollama",
+        "langchain",
+        "unsplash",
+        "kmeans",
+        "imread",
+        "imwrite",
+        "imread",
+        "cvtColor",
+        "gaussianblur",
+        "canny",
+        "findcontours",
+        "contourarea",
+        "arclength",
+        "approxpolydp",
+        "bincount",
+        "argmax",
+        "astype",
+        "dtype",
+        "uvicorn"
+    ]
+}
